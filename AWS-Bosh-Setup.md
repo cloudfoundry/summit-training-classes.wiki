@@ -68,4 +68,5 @@
     * Select "acknowledge" check box
     * Select "Launch Instances" push button
   * Select "View Instances" push button
+  * Give our instance a name by selecting the pencil icon in the Name column. 
  
