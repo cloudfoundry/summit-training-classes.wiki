@@ -67,4 +67,5 @@
     * Under "Select a key pair" choose the "bosh" key pair created above.
     * Select "acknowledge" check box
     * Select "Launch Instances" push button
+  * Select "View Instances" push button
  
