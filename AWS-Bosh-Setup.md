@@ -69,4 +69,5 @@
     * Select "Launch Instances" push button
   * Select "View Instances" push button
   * Give our instance a name by selecting the pencil icon in the Name column. 
+  * When "Status Checks" column is 2 of 2, the instance is ready to use.
  
