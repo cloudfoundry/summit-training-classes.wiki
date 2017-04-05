@@ -70,4 +70,12 @@
   * Select "View Instances" push button
   * Give our instance a name by selecting the pencil icon in the Name column. 
   * When "Status Checks" column is 2 of 2, the instance is ready to use.
- 
+
+* ssh to instance
+  * ssh -i ~/.ssh/<key> ubuntu@<instance hostname>
+  * sudo apt-get install ruby2.0 -y
+  * sudo gem install bosh_cli --no-ri --no-rdoc
+  * sudo gem install bundler --no-ri --no-rdoc
+  * sudo apt-get update
+  * sudo apt-get install vagrant
+  * vagrant plugin install vagrant-aws
