@@ -29,7 +29,8 @@
   * Source: "Select bosh-cf from autocomplete"
   * Add Rule push button
   * Type: All UDP
-  * Source: "Select bosh-cf-sg from autocomplete"
+  * Source: "Custom" from drop down
+  * Source: "Select bosh-cf from autocomplete"
   * Add Rule push button
   * Type: SSH (22)
   * Source: Select "My IP" from drop down.
