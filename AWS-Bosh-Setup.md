@@ -21,7 +21,7 @@
     * VPC: bosh-cf
     * Click Create push button
 * Select security from the list - bosh-cf-sg
-* In the bottom tabs select "Inbound Rules"
+* In the bottom tabs select "Inbound Rules"  (TODO: Rework with jump box and bosh security groups)
   * Click Edit
   * Add Rule push button
   * Type: All TCP
