@@ -5,6 +5,7 @@
     * VPC Name: bosh-cf
     * Availiability - us-east-1a has the most resources. This is a choice though.
     * Subnet name - bosh-public-net   <-- Giving a name here allows for a meaningful name in the list of subnets.
+    * Select "Create VPC"
 * Stay on VPC dashboard click on "Subnets"
   * Select the public subnet just create - bosh-cf
   * Select "Subnet Actions" drop down
