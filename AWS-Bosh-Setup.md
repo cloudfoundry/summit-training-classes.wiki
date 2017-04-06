@@ -42,7 +42,7 @@
   * Type: Custom TCP Rule
   * Port Range: 25555
   * Click "Save"
-* Staying on the EC2 Dashboard under Network & Security select "Key Pairs"
+* Staying on the EC2 Dashboard under Network & Security select "Key Pairs" (Note: We used a common private key)
   * Create Key Pair push button
     * Key pair name: bosh
       * Private key is displayed on Mac or downloaded to Downloads area.
